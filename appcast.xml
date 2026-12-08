@@ -3,20 +3,21 @@
     <channel>
         <title>Sideline</title>
         <item>
-            <title>0.5</title>
-            <pubDate>Mon, 30 Nov 2026 16:21:32 -0500</pubDate>
-            <sparkle:version>20261130162129</sparkle:version>
-            <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+            <title>0.6</title>
+            <pubDate>Tue, 08 Dec 2026 10:07:18 -0800</pubDate>
+            <sparkle:version>20261208100715</sparkle:version>
+            <sparkle:shortVersionString>0.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Sideline 0.5
+            <description sparkle:format="markdown"><![CDATA[## Sideline 0.6
 
-First version with automatic updates. From now on Sideline checks for a new version once a day and offers to install it.
-
-- Fixes from a full test pass: a crash when opening an empty folder, caption templates being forgotten, Develop edits landing on the wrong photo, and safer ingest and rename.
-- New colour rendering in Develop.
-- Copy and paste captions across selected photos.
+- Ingest now numbers photos in the order they were taken, across every card selected, instead of one card after another.
+- Ingest window: choose between copying straight into the Primary folder or into a named folder inside it. The folder name is filled in from your last ingest.
+- Ingest window shows how much room is left on the destination drive and stops you if the photos will not fit.
+- A selected photo stays selected when you switch between Tagged and All, or change the sort.
+- New Tasks area in the bottom-left corner showing ingest and export progress.
+- The Recent list is gone from the sidebar.
 ]]></description>
-            <enclosure url="https://github.com/madelinemmhinkley/sideline-updates/releases/download/v0.5/Sideline-0.5.zip" length="45566484" type="application/octet-stream" sparkle:edSignature="6YU94ijGwzjQQL9O7l1SDXxejTMPGUqqv90OE0MZ+HyCaW4EsE1cWZMg6HRIjktjZI0n8E1V8UMnsuEUUfoTDg=="/>
+            <enclosure url="https://github.com/madelinemmhinkley/sideline-updates/releases/download/v0.6/Sideline-0.6.zip" length="45618876" type="application/octet-stream" sparkle:edSignature="8V1AEGcLdJp6a1+RuqLjgviZUBG3mi6nvL04zP/f2kpIGfqSpxIbzaPAxc+m/c6MJXGQfG0EzD3g8K3B67LKBw=="/>
         </item>
     </channel>
 </rss>
