@@ -3,21 +3,17 @@
     <channel>
         <title>Sideline</title>
         <item>
-            <title>0.6</title>
-            <pubDate>Tue, 08 Dec 2026 10:07:18 -0800</pubDate>
-            <sparkle:version>20261208100715</sparkle:version>
-            <sparkle:shortVersionString>0.6</sparkle:shortVersionString>
+            <title>0.7</title>
+            <pubDate>Sun, 13 Dec 2026 11:07:32 -0800</pubDate>
+            <sparkle:version>20261213110729</sparkle:version>
+            <sparkle:shortVersionString>0.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Sideline 0.6
+            <description sparkle:format="markdown"><![CDATA[## Sideline 0.7
 
-- Ingest now numbers photos in the order they were taken, across every card selected, instead of one card after another.
-- Ingest window: choose between copying straight into the Primary folder or into a named folder inside it. The folder name is filled in from your last ingest.
-- Ingest window shows how much room is left on the destination drive and stops you if the photos will not fit.
-- A selected photo stays selected when you switch between Tagged and All, or change the sort.
-- New Tasks area in the bottom-left corner showing ingest and export progress.
-- The Recent list is gone from the sidebar.
+- The Show and Sort menus in the toolbar now always spell out what is chosen ("Show: All", "Sort: Name").
+- New option, Show: Untagged, lists every photo without a tag.
 ]]></description>
-            <enclosure url="https://github.com/madelinemmhinkley/sideline-updates/releases/download/v0.6/Sideline-0.6.zip" length="45618876" type="application/octet-stream" sparkle:edSignature="8V1AEGcLdJp6a1+RuqLjgviZUBG3mi6nvL04zP/f2kpIGfqSpxIbzaPAxc+m/c6MJXGQfG0EzD3g8K3B67LKBw=="/>
+            <enclosure url="https://github.com/madelinemmhinkley/sideline-updates/releases/download/v0.7/Sideline-0.7.zip" length="45627256" type="application/octet-stream" sparkle:edSignature="cupdgRpIVKA2cOepLOqB1WoTu5fmwF1ngu12Es/bLLffHP1VTIGKNwd5ZejZbKxdgNWbEwlRZr3PuiXGRfM8Bg=="/>
         </item>
     </channel>
 </rss>
